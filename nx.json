@@ -108,7 +108,8 @@
         "targetName": "e2e",
         "ciTargetName": "e2e-ci",
         "componentTestingTargetName": "component-test",
-        "openTargetName": "open-cypress"
+        "openTargetName": "open-cypress",
+        "installBinary": false
       }
     },
     {
